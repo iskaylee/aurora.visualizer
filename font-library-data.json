@@ -1,0 +1,259 @@
+[
+  {
+    "name": "Cormorant Garamond",
+    "mood": "Dark",
+    "profile": "cinematic",
+    "description": "Editorial and cinematic",
+    "weight": 500
+  },
+  {
+    "name": "Instrument Serif",
+    "mood": "Dark",
+    "profile": "cinematic",
+    "description": "Understated and dramatic",
+    "weight": 400
+  },
+  {
+    "name": "Playfair Display",
+    "mood": "Romantic",
+    "profile": "intimate",
+    "description": "Ornate and emotional",
+    "weight": 500
+  },
+  {
+    "name": "Fraunces",
+    "mood": "Romantic",
+    "profile": "intimate",
+    "description": "Warm and expressive",
+    "weight": 500
+  },
+  {
+    "name": "Space Grotesk",
+    "mood": "Electronic",
+    "profile": "modern",
+    "description": "Geometric and futuristic",
+    "weight": 500
+  },
+  {
+    "name": "Syne",
+    "mood": "Electronic",
+    "profile": "energetic",
+    "description": "Experimental energy",
+    "weight": 600
+  },
+  {
+    "name": "Anton",
+    "mood": "Energetic",
+    "profile": "energetic",
+    "description": "Condensed and powerful",
+    "weight": 400
+  },
+  {
+    "name": "Bricolage Grotesque",
+    "mood": "Energetic",
+    "profile": "energetic",
+    "description": "Expressive editorial sans",
+    "weight": 700
+  },
+  {
+    "name": "Newsreader",
+    "mood": "Dreamy",
+    "profile": "retro",
+    "description": "Soft and nostalgic",
+    "weight": 500
+  },
+  {
+    "name": "Caveat",
+    "autoSafe": false,
+    "mood": "Dreamy",
+    "profile": "retro",
+    "description": "Handwritten and personal",
+    "weight": 500
+  },
+  {
+    "name": "Outfit",
+    "mood": "Modern",
+    "profile": "modern",
+    "description": "Minimal and clean",
+    "weight": 500
+  },
+  {
+    "name": "Manrope",
+    "mood": "Modern",
+    "profile": "modern",
+    "description": "Quietly contemporary",
+    "weight": 500
+  },
+  {
+    "name": "Cinzel",
+    "mood": "Dark",
+    "profile": "cinematic",
+    "description": "Grand cinematic capitals",
+    "weight": 500
+  },
+  {
+    "name": "Bodoni Moda",
+    "mood": "Dark",
+    "profile": "cinematic",
+    "description": "High contrast editorial drama",
+    "weight": 500
+  },
+  {
+    "name": "DM Serif Display",
+    "mood": "Dark",
+    "profile": "cinematic",
+    "description": "Classic dramatic display serif",
+    "weight": 400
+  },
+  {
+    "name": "Libre Baskerville",
+    "mood": "Dark",
+    "profile": "cinematic",
+    "description": "Literary traditional serif",
+    "weight": 400
+  },
+  {
+    "name": "Dancing Script",
+    "autoSafe": false,
+    "mood": "Romantic",
+    "profile": "intimate",
+    "description": "Flowing handwritten romance",
+    "weight": 500
+  },
+  {
+    "name": "Great Vibes",
+    "autoSafe": false,
+    "mood": "Romantic",
+    "profile": "intimate",
+    "description": "Decorative calligraphic flourish",
+    "weight": 400
+  },
+  {
+    "name": "Sacramento",
+    "autoSafe": false,
+    "mood": "Romantic",
+    "profile": "intimate",
+    "description": "Light personal script",
+    "weight": 400
+  },
+  {
+    "name": "Pacifico",
+    "autoSafe": false,
+    "mood": "Romantic",
+    "profile": "intimate",
+    "description": "Playful bold script",
+    "weight": 400
+  },
+  {
+    "name": "Orbitron",
+    "mood": "Electronic",
+    "profile": "modern",
+    "description": "Futuristic geometric display",
+    "weight": 500
+  },
+  {
+    "name": "Chakra Petch",
+    "mood": "Electronic",
+    "profile": "modern",
+    "description": "Angular technical lettering",
+    "weight": 500
+  },
+  {
+    "name": "Rajdhani",
+    "mood": "Electronic",
+    "profile": "energetic",
+    "description": "Condensed digital-tech style",
+    "weight": 500
+  },
+  {
+    "name": "Sora",
+    "mood": "Electronic",
+    "profile": "modern",
+    "description": "Contemporary tech sans",
+    "weight": 500
+  },
+  {
+    "name": "Bebas Neue",
+    "mood": "Energetic",
+    "profile": "energetic",
+    "description": "Tall bold condensed headline",
+    "weight": 400
+  },
+  {
+    "name": "Oswald",
+    "mood": "Energetic",
+    "profile": "energetic",
+    "description": "Strong narrow sans",
+    "weight": 500
+  },
+  {
+    "name": "Archivo Black",
+    "mood": "Energetic",
+    "profile": "energetic",
+    "description": "Heavy punchy headline",
+    "weight": 400
+  },
+  {
+    "name": "Teko",
+    "mood": "Energetic",
+    "profile": "energetic",
+    "description": "Tall condensed kinetic display",
+    "weight": 500
+  },
+  {
+    "name": "Abril Fatface",
+    "mood": "Dreamy",
+    "profile": "retro",
+    "description": "Vintage expressive display serif",
+    "weight": 400
+  },
+  {
+    "name": "Josefin Sans",
+    "mood": "Dreamy",
+    "profile": "retro",
+    "description": "Retro modern geometric",
+    "weight": 500
+  },
+  {
+    "name": "Quicksand",
+    "mood": "Dreamy",
+    "profile": "retro",
+    "description": "Rounded soft geometry",
+    "weight": 500
+  },
+  {
+    "name": "Raleway",
+    "mood": "Dreamy",
+    "profile": "retro",
+    "description": "Light and airy elegance",
+    "weight": 500
+  },
+  {
+    "name": "DM Sans",
+    "mood": "Modern",
+    "profile": "modern",
+    "description": "Precise editorial sans",
+    "weight": 500
+  },
+  {
+    "name": "Inter",
+    "mood": "Modern",
+    "profile": "modern",
+    "description": "Highly legible modern sans",
+    "weight": 500
+  },
+  {
+    "name": "Plus Jakarta Sans",
+    "mood": "Modern",
+    "profile": "modern",
+    "description": "Polished contemporary sans",
+    "weight": 500
+  },
+  {
+    "name": "Urbanist",
+    "mood": "Modern",
+    "profile": "modern",
+    "description": "Stylish minimal geometry",
+    "weight": 500
+  }
+]
